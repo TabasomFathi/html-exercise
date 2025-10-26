@@ -1,0 +1,23 @@
+body{
+  margin: 10px;
+}
+
+     /** #product + p{
+        color: orange;
+      }
+     /**   #product > p{
+      *  color: orange;
+      }
+      */
+       /**   #product ~ p{
+      *  color: orange;
+      }
+      */
+p{
+  color: dodgerblue;
+  border: 1px solid black;
+}
+strong{
+  color: initial;
+  border: inherit;
+}
